@@ -1,1 +1,1 @@
-# java_exerc_basic
+# java-exercicios-basicos
